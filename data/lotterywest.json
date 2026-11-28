@@ -2,6 +2,22 @@
  "tattslotto": {
   "draws": [
    {
+    "draw_no": 4733,
+    "date": "2026-11-28",
+    "main": [
+     42,
+     14,
+     24,
+     28,
+     33,
+     8
+    ],
+    "supp": [
+     39,
+     7
+    ]
+   },
+   {
     "draw_no": 4731,
     "date": "2026-11-21",
     "main": [
@@ -144,25 +160,39 @@
      24,
      35
     ]
-   },
-   {
-    "draw_no": 4713,
-    "date": "2026-09-19",
-    "main": [
-     27,
-     39,
-     33,
-     32,
-     1,
-     10
-    ],
-    "supp": [
-     13,
-     26
-    ]
    }
   ],
   "dividends": [
+   {
+    "draw_no": 4733,
+    "date": "2026-11-28",
+    "divisions": {
+     "1": {
+      "each": 1967052.15,
+      "winners": 3
+     },
+     "2": {
+      "each": 9591.25,
+      "winners": 59
+     },
+     "3": {
+      "each": 884.0,
+      "winners": 969
+     },
+     "4": {
+      "each": 25.7,
+      "winners": 49448
+     },
+     "5": {
+      "each": 15.35,
+      "winners": 129519
+     },
+     "6": {
+      "each": 9.6,
+      "winners": 700288
+     }
+    }
+   },
    {
     "draw_no": 4731,
     "date": "2026-11-21",
@@ -432,42 +462,12 @@
       "winners": 721220
      }
     }
-   },
-   {
-    "draw_no": 4713,
-    "date": "2026-09-19",
-    "divisions": {
-     "1": {
-      "each": 6394286.39,
-      "winners": 1
-     },
-     "2": {
-      "each": 15737.3,
-      "winners": 39
-     },
-     "3": {
-      "each": 1095.6,
-      "winners": 848
-     },
-     "4": {
-      "each": 29.65,
-      "winners": 46495
-     },
-     "5": {
-      "each": 17.0,
-      "winners": 127008
-     },
-     "6": {
-      "each": 10.5,
-      "winners": 694706
-     }
-    }
    }
   ],
   "upcoming": {
-   "draw_number": 4733,
-   "draw_close": "2026-11-28T10:00:00Z",
-   "sales_close": "2026-11-28T09:59:30Z",
+   "draw_number": 4735,
+   "draw_close": "2026-12-05T10:00:00Z",
+   "sales_close": "2026-12-05T09:59:30Z",
    "jackpot": 6000000,
    "jackpot_text": "$6 million"
   }
@@ -1078,6 +1078,23 @@
  "setforlife": {
   "draws": [
    {
+    "draw_no": 4132,
+    "date": "2026-11-28",
+    "main": [
+     5,
+     14,
+     16,
+     42,
+     38,
+     25,
+     6
+    ],
+    "supp": [
+     11,
+     29
+    ]
+   },
+   {
     "draw_no": 4131,
     "date": "2026-11-27",
     "main": [
@@ -1229,26 +1246,47 @@
      27,
      20
     ]
-   },
-   {
-    "draw_no": 4122,
-    "date": "2026-11-18",
-    "main": [
-     27,
-     22,
-     35,
-     43,
-     34,
-     18,
-     36
-    ],
-    "supp": [
-     38,
-     25
-    ]
    }
   ],
   "dividends": [
+   {
+    "draw_no": 4132,
+    "date": "2026-11-28",
+    "divisions": {
+     "1": {
+      "each": 0.0,
+      "winners": 0
+     },
+     "2": {
+      "each": 0.0,
+      "winners": 0
+     },
+     "3": {
+      "each": 1963.6,
+      "winners": 5
+     },
+     "4": {
+      "each": 165.3,
+      "winners": 54
+     },
+     "5": {
+      "each": 43.05,
+      "winners": 477
+     },
+     "6": {
+      "each": 27.15,
+      "winners": 1741
+     },
+     "7": {
+      "each": 13.85,
+      "winners": 9096
+     },
+     "8": {
+      "each": 11.0,
+      "winners": 21302
+     }
+    }
+   },
    {
     "draw_no": 4131,
     "date": "2026-11-27",
@@ -1590,50 +1628,12 @@
       "winners": 24064
      }
     }
-   },
-   {
-    "draw_no": 4122,
-    "date": "2026-11-18",
-    "divisions": {
-     "1": {
-      "each": 0.0,
-      "winners": 0
-     },
-     "2": {
-      "each": 80000.0,
-      "winners": 1
-     },
-     "3": {
-      "each": 1236.95,
-      "winners": 8
-     },
-     "4": {
-      "each": 136.3,
-      "winners": 66
-     },
-     "5": {
-      "each": 41.8,
-      "winners": 495
-     },
-     "6": {
-      "each": 29.45,
-      "winners": 1619
-     },
-     "7": {
-      "each": 13.85,
-      "winners": 9164
-     },
-     "8": {
-      "each": 12.65,
-      "winners": 18624
-     }
-    }
    }
   ],
   "upcoming": {
-   "draw_number": 4132,
-   "draw_close": "2026-11-28T11:00:00Z",
-   "sales_close": "2026-11-28T10:59:30Z",
+   "draw_number": 4133,
+   "draw_close": "2026-11-29T11:00:00Z",
+   "sales_close": "2026-11-29T10:59:30Z",
    "jackpot": 0,
    "jackpot_text": "$20K a mth for 20 yrs + $200K"
   }
