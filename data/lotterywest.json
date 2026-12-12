@@ -1078,6 +1078,23 @@
  "setforlife": {
   "draws": [
    {
+    "draw_no": 4145,
+    "date": "2026-12-11",
+    "main": [
+     20,
+     41,
+     40,
+     22,
+     4,
+     23,
+     29
+    ],
+    "supp": [
+     43,
+     35
+    ]
+   },
+   {
     "draw_no": 4144,
     "date": "2026-12-10",
     "main": [
@@ -1229,26 +1246,47 @@
      30,
      17
     ]
-   },
-   {
-    "draw_no": 4135,
-    "date": "2026-12-01",
-    "main": [
-     15,
-     43,
-     44,
-     8,
-     19,
-     16,
-     12
-    ],
-    "supp": [
-     5,
-     41
-    ]
    }
   ],
   "dividends": [
+   {
+    "draw_no": 4145,
+    "date": "2026-12-11",
+    "divisions": {
+     "1": {
+      "each": 0.0,
+      "winners": 0
+     },
+     "2": {
+      "each": 0.0,
+      "winners": 0
+     },
+     "3": {
+      "each": 622.1,
+      "winners": 17
+     },
+     "4": {
+      "each": 150.2,
+      "winners": 64
+     },
+     "5": {
+      "each": 40.7,
+      "winners": 543
+     },
+     "6": {
+      "each": 27.6,
+      "winners": 1847
+     },
+     "7": {
+      "each": 13.5,
+      "winners": 10038
+     },
+     "8": {
+      "each": 12.45,
+      "winners": 20264
+     }
+    }
+   },
    {
     "draw_no": 4144,
     "date": "2026-12-10",
@@ -1590,50 +1628,12 @@
       "winners": 19299
      }
     }
-   },
-   {
-    "draw_no": 4135,
-    "date": "2026-12-01",
-    "divisions": {
-     "1": {
-      "each": 0.0,
-      "winners": 0
-     },
-     "2": {
-      "each": 0.0,
-      "winners": 0
-     },
-     "3": {
-      "each": 1087.4,
-      "winners": 9
-     },
-     "4": {
-      "each": 185.35,
-      "winners": 48
-     },
-     "5": {
-      "each": 37.95,
-      "winners": 539
-     },
-     "6": {
-      "each": 26.2,
-      "winners": 1799
-     },
-     "7": {
-      "each": 13.35,
-      "winners": 9383
-     },
-     "8": {
-      "each": 11.1,
-      "winners": 20992
-     }
-    }
    }
   ],
   "upcoming": {
-   "draw_number": 4145,
-   "draw_close": "2026-12-11T11:00:00Z",
-   "sales_close": "2026-12-11T10:59:30Z",
+   "draw_number": 4146,
+   "draw_close": "2026-12-12T11:00:00Z",
+   "sales_close": "2026-12-12T10:59:30Z",
    "jackpot": 0,
    "jackpot_text": "$20K a mth for 20 yrs + $200K"
   }
