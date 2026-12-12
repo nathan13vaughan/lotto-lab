@@ -465,11 +465,11 @@
    }
   ],
   "upcoming": {
-   "draw_number": 4737,
-   "draw_close": "2026-12-12T10:00:00Z",
-   "sales_close": "2026-12-12T09:59:30Z",
-   "jackpot": 6000000,
-   "jackpot_text": "$6 million"
+   "draw_number": 4739,
+   "draw_close": "2026-12-19T10:00:00Z",
+   "sales_close": "2026-12-19T09:59:30Z",
+   "jackpot": 0,
+   "jackpot_text": "To be advised"
   }
  },
  "powerball": {
