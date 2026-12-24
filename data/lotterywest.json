@@ -475,6 +475,23 @@
  "powerball": {
   "draws": [
    {
+    "draw_no": 1597,
+    "date": "2026-12-24",
+    "main": [
+     9,
+     8,
+     12,
+     4,
+     18,
+     7,
+     28
+    ],
+    "powerball": [
+     12
+    ],
+    "supp": []
+   },
+   {
     "draw_no": 1596,
     "date": "2026-12-17",
     "main": [
@@ -626,26 +643,51 @@
      13
     ],
     "supp": []
-   },
-   {
-    "draw_no": 1587,
-    "date": "2026-10-15",
-    "main": [
-     14,
-     24,
-     15,
-     3,
-     27,
-     32,
-     30
-    ],
-    "powerball": [
-     16
-    ],
-    "supp": []
    }
   ],
   "dividends": [
+   {
+    "draw_no": 1597,
+    "date": "2026-12-24",
+    "divisions": {
+     "1": {
+      "each": 0.0,
+      "winners": 0
+     },
+     "2": {
+      "each": 255698.2,
+      "winners": 3
+     },
+     "3": {
+      "each": 9583.6,
+      "winners": 99
+     },
+     "4": {
+      "each": 487.15,
+      "winners": 1699
+     },
+     "5": {
+      "each": 168.35,
+      "winners": 3717
+     },
+     "6": {
+      "each": 77.4,
+      "winners": 50321
+     },
+     "7": {
+      "each": 45.15,
+      "winners": 67061
+     },
+     "8": {
+      "each": 22.1,
+      "winners": 292444
+     },
+     "9": {
+      "each": 13.9,
+      "winners": 798794
+     }
+    }
+   },
    {
     "draw_no": 1596,
     "date": "2026-12-17",
@@ -1023,60 +1065,35 @@
       "winners": 391883
      }
     }
-   },
-   {
-    "draw_no": 1587,
-    "date": "2026-10-15",
-    "divisions": {
-     "1": {
-      "each": 100000000.0,
-      "winners": 1
-     },
-     "2": {
-      "each": 172306.45,
-      "winners": 12
-     },
-     "3": {
-      "each": 13749.4,
-      "winners": 186
-     },
-     "4": {
-      "each": 619.85,
-      "winners": 3599
-     },
-     "5": {
-      "each": 218.9,
-      "winners": 7706
-     },
-     "6": {
-      "each": 93.6,
-      "winners": 112221
-     },
-     "7": {
-      "each": 54.95,
-      "winners": 148546
-     },
-     "8": {
-      "each": 24.55,
-      "winners": 708527
-     },
-     "9": {
-      "each": 14.5,
-      "winners": 2063843
-     }
-    }
    }
   ],
   "upcoming": {
-   "draw_number": 1597,
-   "draw_close": "2026-12-24T10:00:00Z",
-   "sales_close": "2026-12-24T09:59:30Z",
-   "jackpot": 30000000,
-   "jackpot_text": "$30 million"
+   "draw_number": 1598,
+   "draw_close": "2026-12-31T10:00:00Z",
+   "sales_close": "2026-12-31T09:59:30Z",
+   "jackpot": 40000000,
+   "jackpot_text": "$40 million"
   }
  },
  "setforlife": {
   "draws": [
+   {
+    "draw_no": 4158,
+    "date": "2026-12-24",
+    "main": [
+     35,
+     11,
+     31,
+     16,
+     9,
+     14,
+     34
+    ],
+    "supp": [
+     17,
+     12
+    ]
+   },
    {
     "draw_no": 4157,
     "date": "2026-12-23",
@@ -1229,26 +1246,47 @@
      44,
      16
     ]
-   },
-   {
-    "draw_no": 4148,
-    "date": "2026-12-14",
-    "main": [
-     18,
-     34,
-     11,
-     14,
-     33,
-     17,
-     43
-    ],
-    "supp": [
-     29,
-     38
-    ]
    }
   ],
   "dividends": [
+   {
+    "draw_no": 4158,
+    "date": "2026-12-24",
+    "divisions": {
+     "1": {
+      "each": 0.0,
+      "winners": 0
+     },
+     "2": {
+      "each": 80000.0,
+      "winners": 1
+     },
+     "3": {
+      "each": 899.8,
+      "winners": 12
+     },
+     "4": {
+      "each": 127.5,
+      "winners": 77
+     },
+     "5": {
+      "each": 39.4,
+      "winners": 573
+     },
+     "6": {
+      "each": 25.6,
+      "winners": 2032
+     },
+     "7": {
+      "each": 13.0,
+      "winners": 10661
+     },
+     "8": {
+      "each": 10.8,
+      "winners": 23820
+     }
+    }
+   },
    {
     "draw_no": 4157,
     "date": "2026-12-23",
@@ -1590,50 +1628,12 @@
       "winners": 21491
      }
     }
-   },
-   {
-    "draw_no": 4148,
-    "date": "2026-12-14",
-    "divisions": {
-     "1": {
-      "each": 0.0,
-      "winners": 0
-     },
-     "2": {
-      "each": 0.0,
-      "winners": 0
-     },
-     "3": {
-      "each": 1280.1,
-      "winners": 8
-     },
-     "4": {
-      "each": 152.6,
-      "winners": 61
-     },
-     "5": {
-      "each": 42.55,
-      "winners": 503
-     },
-     "6": {
-      "each": 27.45,
-      "winners": 1799
-     },
-     "7": {
-      "each": 13.7,
-      "winners": 9588
-     },
-     "8": {
-      "each": 11.8,
-      "winners": 20647
-     }
-    }
    }
   ],
   "upcoming": {
-   "draw_number": 4158,
-   "draw_close": "2026-12-24T11:00:00Z",
-   "sales_close": "2026-12-24T10:59:30Z",
+   "draw_number": 4159,
+   "draw_close": "2026-12-25T11:00:00Z",
+   "sales_close": "2026-12-25T10:59:30Z",
    "jackpot": 0,
    "jackpot_text": "$20K a mth for 20 yrs + $200K"
   }
